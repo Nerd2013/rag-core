@@ -20,3 +20,5 @@ venv/
 dist/
 build/
 *.egg-info/*.code-workspace
+*.code-workspace
+rag_core.egg-info/
