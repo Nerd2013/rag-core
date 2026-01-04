@@ -33,9 +33,7 @@ classifiers = [
   "License :: OSI Approved :: MIT License",
 ]
 
-dependencies = [
-  # Intentionally minimal
-]
+dependencies = []
 
 [project.optional-dependencies]
 dev = [
@@ -43,7 +41,7 @@ dev = [
 ]
 
 [tool.setuptools]
-packages = { find = { where = ["."] } }
+packages = ["rag_core"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
